@@ -86,17 +86,7 @@ A responsive portfolio website showcasing my skills, education and projects.
 
 ---
 
-# 📊 GitHub Stats
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
 
 # 🔥 GitHub Streak
 
@@ -108,21 +98,12 @@ A responsive portfolio website showcasing my skills, education and projects.
 
 ---
 
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&margin-w=10"/>
-
-</p>
-
----
 
 # 📈 Contribution Graph
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=deshmukhvaishnavi04163-byte&theme=tokyo-night"/>
 
 </p>
 
@@ -142,8 +123,8 @@ A responsive portfolio website showcasing my skills, education and projects.
 
 # 📫 Connect With Me
 
-- 📧 YOUR_EMAIL
-- 💼 https://github.com/YOUR_USERNAME
+- 📧 YOUR_EMAIL :deshmukhvaishnavi04163@gmail.com
+- 💼 https://github.com/deshmukhvaishnavi04163-byte
 
 ---
 
